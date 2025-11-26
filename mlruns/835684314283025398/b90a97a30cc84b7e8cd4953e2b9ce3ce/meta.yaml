@@ -1,0 +1,14 @@
+artifact_uri: file:D:/rl/mlruns/835684314283025398/b90a97a30cc84b7e8cd4953e2b9ce3ce/artifacts
+end_time: 1760870581968
+entry_point_name: ''
+experiment_id: '835684314283025398'
+lifecycle_stage: active
+run_id: b90a97a30cc84b7e8cd4953e2b9ce3ce
+run_name: PPO_Trader
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760870347737
+status: 4
+tags: []
+user_id: sairi

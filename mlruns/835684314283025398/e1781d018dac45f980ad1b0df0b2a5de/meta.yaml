@@ -1,0 +1,14 @@
+artifact_uri: file:D:/rl/mlruns/835684314283025398/e1781d018dac45f980ad1b0df0b2a5de/artifacts
+end_time: 1760874080456
+entry_point_name: ''
+experiment_id: '835684314283025398'
+lifecycle_stage: active
+run_id: e1781d018dac45f980ad1b0df0b2a5de
+run_name: A2C_Trader
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760873825103
+status: 3
+tags: []
+user_id: sairi

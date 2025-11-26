@@ -1,0 +1,14 @@
+artifact_uri: file:D:/rl/mlruns/835684314283025398/27f88cbca6c64322b8d1278978dff2b9/artifacts
+end_time: 1760873341509
+entry_point_name: ''
+experiment_id: '835684314283025398'
+lifecycle_stage: active
+run_id: 27f88cbca6c64322b8d1278978dff2b9
+run_name: DQN_Trader
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760873341453
+status: 4
+tags: []
+user_id: sairi
